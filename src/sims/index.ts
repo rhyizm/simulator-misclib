@@ -21,6 +21,8 @@ import { WalkthroughGateSim } from "./walkthrough-gate/WalkthroughGateSim";
 import { WalkthroughGateArticle } from "./walkthrough-gate/article";
 import { FluClosureSim } from "./flu-closure/FluClosureSim";
 import { FluClosureArticle } from "./flu-closure/article";
+import { SnowClosureSim } from "./snow-closure/SnowClosureSim";
+import { SnowClosureArticle } from "./snow-closure/article";
 
 export interface SimModule {
   /** インタラクティブなシミュレーション本体 (client component) */
@@ -41,4 +43,5 @@ export const simModules: Record<string, SimModule> = {
   "food-tax": { Sim: FoodTaxSim, Article: FoodTaxArticle },
   "walkthrough-gate": { Sim: WalkthroughGateSim, Article: WalkthroughGateArticle },
   "flu-closure": { Sim: FluClosureSim, Article: FluClosureArticle },
+  "snow-closure": { Sim: SnowClosureSim, Article: SnowClosureArticle },
 };
